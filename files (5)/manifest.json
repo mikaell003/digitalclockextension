@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Digital Rain Clock",
+  "version": "1.0",
+  "description": "Matrix-style falling characters that occasionally resolve into the current time.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}
